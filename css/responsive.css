@@ -19,4 +19,8 @@ main{max-width:72rem;margin:0 auto;padding:1.5rem 1rem}
 @media (min-width:992px){
  .lista{grid-template-columns:repeat(3,1fr)}
  main{padding:2.5rem 1rem}
+ .card { overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
 }
+
+
