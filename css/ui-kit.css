@@ -1,0 +1,21 @@
+/* UI Kit - Sistema de Rescate: tokens y componentes */
+:root{--ink:#0f2a3d;--teal:#1b7f79;--yellow:#ffc93c;--paper:#f5f7f8;--line:#d5dde2;--red:#c8372d;--radius:6px;
+--font:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.55}
+h1,h2,h3{line-height:1.2;margin:0 0 .5rem}
+p{margin:0 0 .75rem}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.btn{display:inline-block;padding:.7rem 1.1rem;border:0;border-radius:var(--radius);background:var(--teal);color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn-alt{background:var(--yellow);color:var(--ink)}
+.card{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:var(--radius);padding:1rem}
+.card.urgente{border-left-color:var(--red)}
+.card.curso{border-left-color:var(--yellow)}
+.badge{display:inline-block;padding:.15rem .6rem;border-radius:99px;font-size:.85rem;font-weight:700;background:var(--line)}
+.badge.urgente{background:var(--red);color:#fff}
+.badge.curso{background:var(--yellow)}
+.badge.listo{background:var(--teal);color:#fff}
+.campo{display:flex;flex-direction:column;gap:.3rem}
+.campo label{font-weight:700}
+.campo input,.campo select,.campo textarea{padding:.7rem;border:1px solid var(--ink);border-radius:var(--radius);font:inherit;background:#fff}
